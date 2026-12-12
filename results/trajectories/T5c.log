@@ -1,0 +1,47 @@
+[INFO] [1796495095.085088105] [flight_test]: Flight test node started
+[INFO] [1796495095.088827509] [flight_test]: Experiment T5c: variant B, speed 0.8 m/s, safe distance 0.7 m
+[INFO] [1796495095.091253681] [flight_test]: Waiting for ArduPilot and ROS services...
+[INFO] [1796495101.639612907] [flight_test]: ArduPilot and all services are available
+[INFO] [1796495104.245197112] [flight_test]: Running pre-arm check
+[INFO] [1796495104.296332748] [flight_test]: Pre-arm check passed: Vehicle is Armable
+[INFO] [1796495106.868182203] [flight_test]: Requesting flight mode 4
+[INFO] [1796495106.909126042] [flight_test]: GUIDED mode enabled
+[INFO] [1796495108.822533940] [flight_test]: Requesting motor arming
+[INFO] [1796495108.953130176] [flight_test]: Motors armed
+[INFO] [1796495110.840420839] [flight_test]: Requesting takeoff to 2.0 m
+[INFO] [1796495110.873553204] [flight_test]: Takeoff command accepted
+[INFO] [1796495110.875089439] [flight_test]: Hovering for 30.0 seconds
+[INFO] [1796495141.061654829] [flight_test]: Hover completed, starting navigation
+[INFO] [1796495142.352676899] [flight_test]: Waiting for altitude 1.7 m
+[INFO] [1796495156.066658085] [flight_test]: Mission started: 5 goals, start=(0.00, 0.00), sign=-1
+[INFO] [1796495156.068429365] [flight_test]: Plan for goal 1/5: 9 points, 15196 cells expanded, 209.7 ms
+[INFO] [1796495193.815481484] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1796495206.483411153] [flight_test]: Replan for goal 1/5: 11 points, 24387 cells expanded, 385.3 ms
+[INFO] [1796495221.123287551] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1796495242.431834938] [flight_test]: Replan for goal 1/5: 10 points, 26097 cells expanded, 436.8 ms
+[INFO] [1796495297.700461686] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1796495317.458204814] [flight_test]: Replan for goal 1/5: 14 points, 38689 cells expanded, 740.2 ms
+[INFO] [1796495361.654525770] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1796495381.115910579] [flight_test]: Replan for goal 1/5: 6 points, 33273 cells expanded, 539.3 ms
+[INFO] [1796495435.585618734] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1796495456.831305709] [flight_test]: Replan for goal 1/5: 14 points, 15103 cells expanded, 242.2 ms
+[INFO] [1796495691.869429401] [flight_test]: Goal 1/5 reached, error 0.19 m
+[INFO] [1796495701.538141587] [flight_test]: Plan for goal 2/5: 9 points, 35534 cells expanded, 525.4 ms
+[INFO] [1796495845.753415038] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1796495867.018820645] [flight_test]: Replan for goal 2/5: 9 points, 27064 cells expanded, 486.6 ms
+[INFO] [1796496064.283627246] [flight_test]: Goal 2/5 reached, error 0.17 m
+[INFO] [1796496071.893837213] [flight_test]: Plan for goal 3/5: 2 points, 72 cells expanded, 14.2 ms
+[INFO] [1796496152.439154181] [flight_test]: Goal 3/5 reached, error 0.13 m
+[INFO] [1796496161.643622636] [flight_test]: Plan for goal 4/5: 9 points, 8888 cells expanded, 101.1 ms
+[INFO] [1796496295.948239238] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1796496319.825684134] [flight_test]: Replan for goal 4/5: 4 points, 170 cells expanded, 20.4 ms
+[INFO] [1796496460.421007596] [flight_test]: Goal 4/5 reached, error 0.16 m
+[INFO] [1796496468.843644000] [flight_test]: Plan for goal 5/5: 2 points, 266 cells expanded, 38.0 ms
+[INFO] [1796496505.365500944] [flight_test]: Goal 5/5 reached, error 0.16 m
+[INFO] [1796496505.367164139] [flight_test]: Mission complete
+[INFO] [1796496507.600801255] [flight_test]: Requesting flight mode 9
+[INFO] [1796496507.629606485] [flight_test]: LAND mode enabled
+[INFO] [1796496553.956471718] [flight_test]: Landing completed
+[INFO] [1796496553.958156612] [flight_test]: Final Gazebo altitude: 0.19 m
+[INFO] [1796496553.959132676] [flight_test]: Flight test completed successfully
+[INFO] [1796496553.961196845] [flight_test]: Metrics: {'experiment': 'T5c', 'variant': 'B', 'smoothing': 'converge', 'base_speed_mps': 0.8, 'safe_distance_m': 0.7, 'goal_tolerance_m': 0.2, 'planned_length_m': 45.286, 'actual_distance_m': 60.464, 'planning_time_ms': 3739.288, 'expanded_cells': 224739, 'replans': 7, 'straight_moves': 703, 'diagonal_moves': 163, 'turns_after_smoothing': 21, 'mission_time_s': 147.0, 'min_lidar_distance_m': 0.664, 'mean_point_error_m': 0.161, 'max_point_error_m': 0.191, 'success': 1}

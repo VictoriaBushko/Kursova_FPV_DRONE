@@ -1,0 +1,7 @@
+experiment,variant,smoothing,base_speed_mps,safe_distance_m,goal_tolerance_m,planned_length_m,actual_distance_m,planning_time_ms,expanded_cells,replans,straight_moves,diagonal_moves,turns_after_smoothing,mission_time_s,min_lidar_distance_m,mean_point_error_m,max_point_error_m,success
+T2,B,converge,0.6,0.7,0.2,45.235,60.117,5400.698,304929,9,704,162,20,184.6,0.703,0.169,0.196,1
+T5a,B,converge,0.4,0.7,0.2,44.976,57.123,4254.192,287295,9,697,163,21,216.6,0.748,0.186,0.197,1
+T5b,B,converge,0.6,0.7,0.2,45.298,58.673,3690.093,227292,7,703,164,21,165.999,0.741,0.167,0.191,1
+T5c,B,converge,0.8,0.7,0.2,45.286,60.464,3739.288,224739,7,703,163,21,147.0,0.664,0.161,0.191,1
+T4,B,converge,0.6,0.7,0.2,45.257,62.394,7245.897,419556,16,702,164,20,194.0,0.82,0.174,0.195,1
+T3,B,converge,0.6,0.7,0.2,45.284,60.285,4123.879,278748,8,704,163,21,177.4,0.737,0.154,0.188,1

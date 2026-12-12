@@ -1,0 +1,51 @@
+Очікування готовності ArduPilot (до 600 с)...
+ArduPilot готовий. Запуск польоту. Журнал: /home/victoria/fpv_labs/src/fpv_course/scripts/../logs/flight_20261211_185617.log
+[INFO] [1797008184.378929229] [flight_test]: Flight test node started
+[INFO] [1797008184.380971610] [flight_test]: Experiment T3b: variant B, speed 0.6 m/s, safe distance 0.7 m
+[INFO] [1797008184.381461430] [flight_test]: Waiting for ArduPilot and ROS services...
+[INFO] [1797008188.338144092] [flight_test]: ArduPilot and all services are available
+[INFO] [1797008190.359697387] [flight_test]: Running pre-arm check
+[INFO] [1797008190.394653718] [flight_test]: Pre-arm check passed: Vehicle is Armable
+[INFO] [1797008192.099627279] [flight_test]: Requesting flight mode 4
+[INFO] [1797008192.114316846] [flight_test]: GUIDED mode enabled
+[INFO] [1797008193.685705032] [flight_test]: Requesting motor arming
+[INFO] [1797008193.789878520] [flight_test]: Motors armed
+[INFO] [1797008195.335446556] [flight_test]: Requesting takeoff to 2.0 m
+[INFO] [1797008195.341263384] [flight_test]: Takeoff command accepted
+[INFO] [1797008195.342594934] [flight_test]: Hovering for 30.0 seconds
+[INFO] [1797008226.732968437] [flight_test]: Hover completed, starting navigation
+[INFO] [1797008228.617597212] [flight_test]: Waiting for altitude 1.7 m
+[INFO] [1797008241.674463268] [flight_test]: Mission started: 5 goals, start=(0.00, 0.00), sign=-1
+[INFO] [1797008241.675067946] [flight_test]: Plan for goal 1/5: 9 points, 15196 cells expanded, 222.3 ms
+[INFO] [1797008274.447939013] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1797008287.039335493] [flight_test]: Replan for goal 1/5: 16 points, 25019 cells expanded, 489.3 ms
+[INFO] [1797008314.890877083] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1797008333.583044030] [flight_test]: Replan for goal 1/5: 9 points, 25756 cells expanded, 394.7 ms
+[INFO] [1797008389.637948854] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1797008407.735364323] [flight_test]: Replan for goal 1/5: 11 points, 40064 cells expanded, 550.7 ms
+[INFO] [1797008440.213441356] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1797008459.075346020] [flight_test]: Replan for goal 1/5: 8 points, 36699 cells expanded, 534.3 ms
+[INFO] [1797008515.021158567] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1797008534.067263388] [flight_test]: Replan for goal 1/5: 8 points, 28530 cells expanded, 361.4 ms
+[INFO] [1797008567.342200106] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1797008578.242871373] [flight_test]: Replan for goal 1/5: 17 points, 13383 cells expanded, 156.9 ms
+[INFO] [1797008877.514859156] [flight_test]: Goal 1/5 reached, error 0.13 m
+[INFO] [1797008887.248088239] [flight_test]: Plan for goal 2/5: 9 points, 35411 cells expanded, 575.4 ms
+[INFO] [1797009049.675080860] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1797009069.700657336] [flight_test]: Replan for goal 2/5: 11 points, 25760 cells expanded, 427.6 ms
+[INFO] [1797009087.749633160] [flight_test]: Route blocked by map change: stop, cancel path, replan
+[INFO] [1797009107.675618339] [flight_test]: Replan for goal 2/5: 6 points, 23513 cells expanded, 264.7 ms
+[INFO] [1797009290.350640746] [flight_test]: Goal 2/5 reached, error 0.13 m
+[INFO] [1797009299.138224386] [flight_test]: Plan for goal 3/5: 2 points, 66 cells expanded, 14.7 ms
+[INFO] [1797009373.669831998] [flight_test]: Goal 3/5 reached, error 0.19 m
+[INFO] [1797009382.181045674] [flight_test]: Plan for goal 4/5: 9 points, 9063 cells expanded, 121.1 ms
+[INFO] [1797009632.750904771] [flight_test]: Goal 4/5 reached, error 0.17 m
+[INFO] [1797009639.930427943] [flight_test]: Plan for goal 5/5: 2 points, 288 cells expanded, 10.6 ms
+[INFO] [1797009680.021761072] [flight_test]: Goal 5/5 reached, error 0.15 m
+[INFO] [1797009680.022840499] [flight_test]: Mission complete
+[INFO] [1797009681.916530292] [flight_test]: Requesting flight mode 9
+[INFO] [1797009681.935756626] [flight_test]: LAND mode enabled
+[INFO] [1797009728.720689463] [flight_test]: Landing completed
+[INFO] [1797009728.724014822] [flight_test]: Final Gazebo altitude: 0.19 m
+[INFO] [1797009728.725306258] [flight_test]: Flight test completed successfully
+[INFO] [1797009728.727028669] [flight_test]: Metrics: {'experiment': 'T3b', 'variant': 'B', 'smoothing': 'converge', 'base_speed_mps': 0.6, 'safe_distance_m': 0.7, 'goal_tolerance_m': 0.2, 'planned_length_m': 45.284, 'actual_distance_m': 60.285, 'planning_time_ms': 4123.879, 'expanded_cells': 278748, 'replans': 8, 'straight_moves': 704, 'diagonal_moves': 163, 'turns_after_smoothing': 21, 'mission_time_s': 177.4, 'min_lidar_distance_m': 0.737, 'mean_point_error_m': 0.154, 'max_point_error_m': 0.188, 'success': 1}
